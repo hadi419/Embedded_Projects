@@ -1,0 +1,23 @@
+# macOS metadata
+.DS_Store
+
+# Credentials and private TLS material
+*.key
+.env
+.env.*
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# PlatformIO build output
+.pio/
+
+# Android/Gradle build output
+.gradle/
+**/build/
+
+# Editor-local files
+.vscode/
+.idea/
+
